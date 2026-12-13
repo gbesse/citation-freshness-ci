@@ -26,6 +26,12 @@ def capture(root, relative, start, end):
 
 
 def verify(root, receipt):
+    excerpt = receipt.get('excerpt')
+    start, end = receipt.get('start'), receipt.get('end')
+    if (type(start) is not int or type(end) is not int or start < 1 or end < start
+            or not isinstance(excerpt,list) or len(excerpt) != end-start+1
+            or any(not isinstance(line,str) for line in excerpt)):
+        return {'status': 'invalid_receipt', 'ok': False}
     target = resolve(root, receipt['path'])
     if not target.exists():
         return {'status': 'missing', 'ok': False}

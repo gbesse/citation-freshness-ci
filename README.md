@@ -52,3 +52,12 @@ MIT.
 ## Contrôle d’adoption · Adoption check · Comprobación de adopción
 
 [Français : essayer un cas concret](examples/adoption-check.md) · [English: try a concrete case](examples/adoption-check.md) · [Español: pruebe un caso concreto](examples/adoption-check.md).
+
+
+## Mise à jour / Update / Actualización
+
+Vérifie la cohérence entre le nombre de lignes citées et les bornes du reçu avant de confirmer l’extrait.
+
+Validate citation span length before reporting that a source matches.
+
+Validar la longitud del fragmento citado antes de confirmar una coincidencia.
